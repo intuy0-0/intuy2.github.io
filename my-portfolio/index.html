@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <title>我的作品集</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- 左边的小花们 -->
+  <div class="side left">
+    < img src="images/flower1.jpg" class="flower rotate">
+    < img src="images/flower2.jpg" class="flower draggable">
+  </div>
+
+  <!-- 中间的图片轮播 -->
+  <div class="carousel-container">
+    <div class="carousel" id="carousel">
+      < img src="images/main1.jpg" class="carousel-img">
+      < img src="images/main2.jpg" class="carousel-img">
+      < img src="images/main3.jpg" class="carousel-img">
+    </div>
+  </div>
+
+  <!-- 右边的小花们 -->
+  <div class="side right">
+    < img src="images/flower3.jpg" class="flower zoom">
+    < img src="images/flower4.jpg" class="flower draggable">
+  </div>
+
+  <!-- 放大预览 -->
+  <div class="lightbox" id="lightbox">
+    <span class="close">&times;</span>
+    < img class="lightbox-img" id="lightbox-img">
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
